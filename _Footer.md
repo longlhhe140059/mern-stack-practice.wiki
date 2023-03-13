@@ -1,0 +1,1 @@
+https://www.mongodb.com/collateral/jumpstart-video-series
