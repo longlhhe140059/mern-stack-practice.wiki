@@ -1,3 +1,2 @@
-* https://www.mongodb.com/languages/mern-stack-tutorial
-* https://www.mongodb.com/collateral/jumpstart-video-series
 * vueJS quick begin: https://youtu.be/nFh7-HfODYY
+* node js: https://youtu.be/7XwPmI811H8
